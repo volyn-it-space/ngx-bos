@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /$
+Allow: /sign$
+Allow: /images/
+Allow: /fonts/
+Allow: /i18n/
+Allow: /*.js$
+Allow: /*.css$
+Allow: /logo.png$
+Allow: /favicon.png$
+Disallow: /
+
+Sitemap: https://bos.volynit.space/sitemap.xml

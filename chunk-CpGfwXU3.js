@@ -1,0 +1,1 @@
+var t=[{path:``,loadComponent:()=>import(`./chunk-Diwt5-eP.js`).then(o=>o.NotificationsComponent)}];export{t as routes};

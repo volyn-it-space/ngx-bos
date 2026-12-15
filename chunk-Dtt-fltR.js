@@ -1,0 +1,1 @@
+import{t as I}from"./chunk-M4s30b9t.js";import"./main-2KLDYPBA.js";export{I as FirebaseTranslationsService};

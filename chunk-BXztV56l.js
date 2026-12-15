@@ -1,0 +1,1 @@
+var t=[{path:``,loadComponent:()=>import(`./chunk-uAtniLEX.js`).then(o=>o.CompanyComponent)}];export{t as routes};
